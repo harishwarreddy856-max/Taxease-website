@@ -1,31 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TaxEase | GST & Income Tax Services</title>
-<meta name="description" content="Support for GST registration, income tax return filing and business compliance.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaxEase 360 | Tax & Business Services</title>
+<meta name="description" content="TaxEase 360 provides GST, income tax and business support services.">
 <style>
-:root{--navy:#10243e;--blue:#1769aa;--gold:#f2b84b;--ink:#172536;--muted:#64748b;--bg:#f5f8fc;--white:#fff}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 22px}
-header{background:var(--navy);color:white;padding:18px 0}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:23px;font-weight:800}.brand span{color:var(--gold)}nav{display:flex;gap:22px;font-size:14px}
-.hero{background:linear-gradient(120deg,#10243e,#1769aa);color:white;padding:82px 0 76px}.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.12;margin:0 0 20px;max-width:700px}.hero p{font-size:18px;max-width:650px;color:#e4efff}.btn{display:inline-block;padding:13px 20px;border-radius:9px;font-weight:700;margin:12px 10px 0 0;background:var(--gold);color:#10243e}.btn.secondary{background:white;color:var(--navy)}
-section{padding:58px 0}.heading{text-align:center;margin-bottom:30px}.heading h2{font-size:32px;margin:0 0 8px;color:var(--navy)}.heading p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.card{background:white;border-radius:15px;padding:25px;box-shadow:0 8px 24px #10243e0b;border:1px solid #e7edf5}.icon{font-size:30px}.card h3{color:var(--navy);margin:10px 0}.card p{color:var(--muted);margin:0}.about{background:white}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.step{padding:20px;border-radius:12px;background:var(--bg)}.step strong{color:var(--blue)}.contact{background:var(--navy);color:white}.contact .heading h2,.contact .heading p{color:white}.contactbox{max-width:700px;margin:auto;background:#ffffff12;border:1px solid #ffffff22;border-radius:15px;padding:28px;text-align:center}.contactbox p{color:#e4efff}.notice{font-size:13px;color:#b9cbe0;margin-top:25px}footer{padding:22px;text-align:center;background:#09182a;color:#bdc9d8;font-size:13px}
-@media(max-width:650px){.nav{flex-direction:column}nav{flex-wrap:wrap;justify-content:center}.hero{padding:55px 0}}
-</style></head>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#263449;background:#fff;line-height:1.6}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px #ddd}
+.logo{font-size:25px;font-weight:bold;color:#0755a5}
+.logo span{color:#16a5dc}
+nav a{text-decoration:none;color:#263449;margin-left:20px;font-weight:600}
+.hero{background:linear-gradient(120deg,#073b78,#087fc4);color:white;padding:90px 8%;text-align:center}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{font-size:19px;margin-bottom:25px}
+.btn{display:inline-block;background:#fff;color:#0755a5;padding:13px 25px;border-radius:6px;text-decoration:none;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+h2{color:#0755a5;font-size:30px;margin-bottom:15px}
+.intro{max-width:750px;margin:auto}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+.card{padding:28px 20px;border:1px solid #e1e9f2;border-radius:10px;box-shadow:0 3px 12px #e9eef4}
+.card h3{color:#0755a5;margin-bottom:10px}
+.card p{color:#586779}
+.contact{background:#f1f7fc}
+.contact p{margin:10px}
+footer{background:#082d55;color:white;text-align:center;padding:25px}
+@media(max-width:650px){
+header{flex-direction:column;gap:12px}
+nav a{margin:5px;font-size:13px}
+.hero h1{font-size:32px}
+}
+</style>
+</head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">Tax<span>Ease</span></a><nav><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap"><h1>Tax & Business Compliance, Made Simple.</h1><p>Friendly, organised support for GST registration, income tax return filing and everyday business compliance needs.</p><a class="btn" href="#services">Explore Services</a><a class="btn secondary" href="#contact">Contact Us</a></div></section>
-<section id="services"><div class="wrap"><div class="heading"><h2>Our Services</h2><p>Practical support for individuals, freelancers and small businesses.</p></div><div class="grid">
-<div class="card"><div class="icon">🧾</div><h3>GST Registration</h3><p>Guidance and document preparation support for GST registration applications.</p></div>
-<div class="card"><div class="icon">📊</div><h3>GST Returns</h3><p>Help organising records and preparing routine GST return filing information.</p></div>
-<div class="card"><div class="icon">💼</div><h3>Income Tax Returns</h3><p>Support with gathering documents and preparing income tax return filing details.</p></div>
-<div class="card"><div class="icon">🏪</div><h3>Business Setup Guidance</h3><p>General guidance on business documentation and common compliance steps.</p></div>
-<div class="card"><div class="icon">📁</div><h3>Documentation Support</h3><p>Help sorting and organising the documents needed for your service request.</p></div>
-<div class="card"><div class="icon">🤝</div><h3>Consultation</h3><p>Discuss your requirements and understand the next steps before proceeding.</p></div>
-</div></div></section>
-<section class="about" id="about"><div class="wrap"><div class="heading"><h2>About Us</h2><p>Clear communication. Careful documentation. Dependable support.</p></div><p style="max-width:800px;margin:auto;text-align:center">We aim to make tax and compliance processes easier to understand by providing organised service support, clear information about documents and transparent communication. Replace this text with your own business story, qualifications and service area.</p></div></section>
-<section id="process"><div class="wrap"><div class="heading"><h2>How It Works</h2><p>A straightforward process from enquiry to service.</p></div><div class="steps"><div class="step"><strong>01 · Enquire</strong><p>Tell us which service you need.</p></div><div class="step"><strong>02 · Document checklist</strong><p>Receive a list of required documents and details.</p></div><div class="step"><strong>03 · Review</strong><p>Information is reviewed and any missing details are clarified.</p></div><div class="step"><strong>04 · Next steps</strong><p>Proceed only after confirming scope, fees and applicable authorisation.</p></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="heading"><h2>Contact Us</h2><p>Have a question? Get in touch.</p></div><div class="contactbox"><h3>Let's discuss your requirements</h3><p>Replace these placeholders with your actual business contact details before publishing.</p><p><strong>Phone / WhatsApp:</strong> +91 XXXXX XXXXX</p><p><strong>Email:</strong> yourbusiness@example.com</p><p><strong>Location:</strong> Hyderabad, Telangana (edit as needed)</p><a class="btn" href="mailto:yourbusiness@example.com?subject=Service%20Enquiry">Send an Email</a><p class="notice">This website is informational and does not guarantee tax outcomes. Tax filings and professional advice should be provided only by appropriately qualified or authorised persons, as applicable.</p></div></div></section>
-</main><footer>© <span id="year"></span> TaxEase. All rights reserved. <br>Replace the sample brand and contact details before publishing.</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+
+<header>
+<div class="logo">TaxEase <span>360</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Your Taxes, Made Easier!</h1>
+<p>Simplifying Taxes, Empowering Businesses.</p>
+<p>Reliable tax and business support services in one place.</p>
+<a class="btn" href="#services">Explore Services</a>
+</div>
+
+<section id="about">
+<h2>Welcome to TaxEase 360</h2>
+<p class="intro">We aim to make tax compliance and business support simpler through convenient, transparent and reliable services for individuals, startups and businesses.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<p>Explore our tax and business support services.</p>
+<div class="services">
+<div class="card"><h3>GST Registration</h3><p>Assistance with GST registration and documentation.</p></div>
+<div class="card"><h3>GST Return Filing</h3><p>Support with periodic GST return preparation and filing.</p></div>
+<div class="card"><h3>Income Tax Returns</h3><p>Assistance with individual and business ITR filing.</p></div>
+<div class="card"><h3>PAN & TAN</h3><p>Application and related documentation assistance.</p></div>
+<div class="card"><h3>MSME Registration</h3><p>Support with Udyam registration.</p></div>
+<div class="card"><h3>Accounting</h3><p>Bookkeeping and accounting support.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact TaxEase 360</h2>
+<p>Need assistance with taxes or business services?</p>
+<p>Contact us to discuss your requirements.</p>
+<a class="btn" href="mailto:contact@taxease360.in">Email Us</a>
+</section>
+
+<footer>
+<p>© 2026 TaxEase 360. All Rights Reserved.</p>
+<p>Simplifying Taxes, Empowering Businesses.</p>
+</footer>
+
+</body>
+</html>
