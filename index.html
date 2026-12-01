@@ -71,6 +71,56 @@ nav a{margin:5px;font-size:13px}
 </section>
 
 <section class="contact" id="contact">
+<h2>Customer Enquiry Form</h2>
+<p>Tell us what service you need. We'll contact you shortly.</p>
+
+<form onsubmit="sendWhatsApp(event)" style="max-width:500px;margin:25px auto;">
+
+<input id="name" type="text" placeholder="Your Full Name" required style="width:100%;padding:13px;margin:8px 0;">
+
+<input id="phone" type="tel" placeholder="Your Mobile Number" required style="width:100%;padding:13px;margin:8px 0;">
+
+<input id="email" type="email" placeholder="Your Email Address" style="width:100%;padding:13px;margin:8px 0;">
+
+<select id="service" required style="width:100%;padding:13px;margin:8px 0;">
+<option value="">Select Service</option>
+<option>GST Registration</option>
+<option>GST Return Filing</option>
+<option>Income Tax Return</option>
+<option>PAN Services</option>
+<option>MSME Registration</option>
+<option>Accounting</option>
+</select>
+
+<textarea id="message" placeholder="Additional Message" style="width:100%;padding:13px;margin:8px 0;height:100px;"></textarea>
+
+<button type="submit" style="background:#0755a5;color:white;padding:14px 25px;border:0;border-radius:6px;font-weight:bold;cursor:pointer;">
+Submit Enquiry
+</button>
+
+</form>
+</section>
+
+<script>
+function sendWhatsApp(event) {
+event.preventDefault();
+
+const name = document.getElementById("name").value;
+const phone = document.getElementById("phone").value;
+const email = document.getElementById("email").value;
+const service = document.getElementById("service").value;
+const message = document.getElementById("message").value;
+
+const text = `New TaxEase 360 Enquiry
+Name: ${name}
+Mobile: ${phone}
+Email: ${email}
+Service: ${service}
+Message: ${message}`;
+
+window.open("https://wa.me/917981762621?text=" + encodeURIComponent(text), "_blank");
+}
+</script>
 <h2>Contact TaxEase 360</h2>
 <p>Need assistance with taxes or business services?</p>
 <p>Contact us to discuss your requirements.</p>
